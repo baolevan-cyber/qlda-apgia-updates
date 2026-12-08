@@ -1,8 +1,8 @@
 {
-  "version": "1.0.27",
+  "version": "1.0.28",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-08T14:45:03.338Z",
-  "sizeBytes": 2012692,
-  "notes": "v1.0.27: Khắc phục lỗi a.toHex is not a function khi đọc file PDF trên Electron bằng cách dùng pdfjs-dist v4.10.38 tương thích hoàn toàn",
+  "releasedAt": "2026-12-08T14:58:48.871Z",
+  "sizeBytes": 2017651,
+  "notes": "v1.0.28: Tích hợp AI Gemini đọc trực tiếp file PDF scan/ảnh văn bản (kể cả chữ viết tay, bảng kẻ ô), đối chiếu chuẩn 100% bảng DONGIABT và tự động gắn ghi chú [KIỂM TRA LẠI] cho mọi dòng còn nghi ngờ",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
