@@ -1,8 +1,8 @@
 {
-  "version": "1.0.28",
+  "version": "1.0.29",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-08T14:58:48.871Z",
-  "sizeBytes": 2017651,
-  "notes": "v1.0.28: Tích hợp AI Gemini đọc trực tiếp file PDF scan/ảnh văn bản (kể cả chữ viết tay, bảng kẻ ô), đối chiếu chuẩn 100% bảng DONGIABT và tự động gắn ghi chú [KIỂM TRA LẠI] cho mọi dòng còn nghi ngờ",
+  "releasedAt": "2026-12-08T15:06:31.659Z",
+  "sizeBytes": 2017662,
+  "notes": "v1.0.29: Hỗ trợ đầy đủ Gemini API Key chuẩn mới AQ.Ab8R... (gửi xác thực qua header x-goog-api-key chuẩn Google AI Studio)",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
