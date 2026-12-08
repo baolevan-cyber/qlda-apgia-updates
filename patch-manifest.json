@@ -1,8 +1,8 @@
 {
-  "version": "1.0.13",
+  "version": "1.0.14",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-08T06:11:20.158Z",
-  "sizeBytes": 1484742,
-  "notes": "v1.0.13: Nâng cấp chất lượng in PDF siêu nét vượt chương trình cũ (viền mảnh vector 0.5pt, mật độ dòng chuẩn hành chính 9.5pt, nền xám dòng nhóm sắc nét, tự động đánh số Trang X/Y)",
+  "releasedAt": "2026-12-08T06:20:10.290Z",
+  "sizeBytes": 1485057,
+  "notes": "v1.0.14: Sửa lỗi trắng màn hình khi chuyển đổi qua lại giữa các loại báo cáo (BCTC, BTCT_ALL, THLD, THKP...) và bổ sung ErrorBoundary bảo vệ giao diện",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
