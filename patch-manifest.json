@@ -1,8 +1,8 @@
 {
-  "version": "1.0.31",
+  "version": "1.0.32",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-08T15:31:39.567Z",
-  "sizeBytes": 2019987,
-  "notes": "v1.0.31: Cập nhật mô hình mặc định sang Gemini 3.8 Flash/Pro, thêm nút tải toàn bộ danh sách mô hình khả dụng trực tiếp từ tài khoản Gemini của bạn, và tự động thử lại/chuyển dự phòng khi Google quá tải tạm thời (503)",
+  "releasedAt": "2026-12-08T15:39:48.458Z",
+  "sizeBytes": 2019998,
+  "notes": "v1.0.32: Mở rộng ô chọn Mô hình AI và hiển thị rõ nút '↻ Tải DS' để tải toàn bộ mô hình Gemini khả dụng từ tài khoản của bạn",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
