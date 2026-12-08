@@ -1,8 +1,8 @@
 {
-  "version": "1.0.21",
+  "version": "1.0.22",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-08T13:55:20.052Z",
-  "sizeBytes": 1487478,
-  "notes": "v1.0.21: Thu gọn cột Số lượng (64px vừa 7 ký tự), Đơn giá (82px), Tỷ lệ BT/HT (56px) và mở rộng cột Ghi chú (175px)",
+  "releasedAt": "2026-12-08T14:01:02.314Z",
+  "sizeBytes": 1487685,
+  "notes": "v1.0.22: Khi click vào ô Ghi chú (nhập nhanh và sửa dòng) tự động phóng to gấp 3 lần (500x96px) để nhập diễn giải thuận tiện; nhấn Enter để lưu hoặc Shift+Enter để xuống dòng",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
