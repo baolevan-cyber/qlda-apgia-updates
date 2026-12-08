@@ -1,8 +1,8 @@
 {
-  "version": "1.0.8",
+  "version": "1.0.9",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-08T05:28:36.580Z",
-  "sizeBytes": 1481234,
-  "notes": "v1.0.8: Cho phép nhập số âm (-) ở Tiền điều chỉnh; khóa Mã số & Tên hạng mục theo DONGIABT; tự động điền Loại đất theo Tên hạng mục",
+  "releasedAt": "2026-12-08T05:41:57.531Z",
+  "sizeBytes": 1482680,
+  "notes": "v1.0.9: Thiết kế lại Bảng tính chi tiết (BTCT/BTCTKK) khi in và xuất Excel chuẩn đẹp như chương trình Access cũ (phân nhóm xám, 9 cột, thông tin hộ)",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
