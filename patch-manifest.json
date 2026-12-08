@@ -1,8 +1,8 @@
 {
-  "version": "1.0.23",
+  "version": "1.0.24",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-08T14:15:30.575Z",
-  "sizeBytes": 1487693,
-  "notes": "v1.0.23: Giảm độ rộng cửa sổ gợi ý thông minh về lại 780px như ban đầu (vẫn giữ hiển thị đủ 8+ hạng mục không bị cắt)",
+  "releasedAt": "2026-12-08T14:20:54.014Z",
+  "sizeBytes": 1487605,
+  "notes": "v1.0.24: Áp dụng font chữ Times New Roman đồng bộ cho toàn bộ chương trình",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
