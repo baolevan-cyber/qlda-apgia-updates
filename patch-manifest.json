@@ -1,8 +1,8 @@
 {
-  "version": "1.0.19",
+  "version": "1.0.20",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-08T13:12:05.283Z",
-  "sizeBytes": 1487378,
-  "notes": "v1.0.19: Mở rộng tối đa cửa sổ gợi ý thông minh khi nhập Mã số/Hạng mục (không bị cắt bởi khung bảng) và hiển thị đủ ~8 hạng mục cùng lúc",
+  "releasedAt": "2026-12-08T13:48:27.511Z",
+  "sizeBytes": 1487477,
+  "notes": "v1.0.20: Mở rộng các cột Số lượng, Đơn giá, HS T/G, Tiền điều chỉnh, Tỷ lệ BT/HT (ẩn mũi tên tăng giảm che số) và đặt lại tên cột chuẩn theo chương trình áp giá cũ",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
