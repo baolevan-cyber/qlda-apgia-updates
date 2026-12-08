@@ -1,8 +1,8 @@
 {
-  "version": "1.0.26",
+  "version": "1.0.27",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-08T14:38:48.597Z",
-  "sizeBytes": 2031326,
-  "notes": "v1.0.26: Bổ sung tính năng Nhập PDF (OCR) — đọc file PDF dạng ảnh scan chưa có lớp chữ (hoặc ảnh chụp), tự động nhận dạng chữ Tiếng Việt, tách số lượng và dò mã đơn giá phù hợp nhất trong DONGIABT để áp giá nhanh",
+  "releasedAt": "2026-12-08T14:45:03.338Z",
+  "sizeBytes": 2012692,
+  "notes": "v1.0.27: Khắc phục lỗi a.toHex is not a function khi đọc file PDF trên Electron bằng cách dùng pdfjs-dist v4.10.38 tương thích hoàn toàn",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
