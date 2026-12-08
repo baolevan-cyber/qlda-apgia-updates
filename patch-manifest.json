@@ -1,8 +1,8 @@
 {
-  "version": "1.0.11",
+  "version": "1.0.12",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-08T05:56:26.859Z",
-  "sizeBytes": 1483010,
-  "notes": "v1.0.11: Tăng độ sắc nét khi in tất cả các bảng và báo cáo (chữ đen đặc chống răng cưa/mờ trên máy in laser, viền 1px đen tuyệt đối, lặp tiêu đề khi sang trang)",
+  "releasedAt": "2026-12-08T06:05:44.094Z",
+  "sizeBytes": 1484530,
+  "notes": "v1.0.12: Bổ sung đầy đủ 9 nút in & thiết lập trang in nhanh ngay trên màn hình Áp giá (In bảng tính chi tiết chung, In tất cả bảng tính, DS hộ ảnh hưởng, Thiết lập trang in, TH đất theo hộ/thửa, THKP, NVTC, Tiền còn lại)",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
