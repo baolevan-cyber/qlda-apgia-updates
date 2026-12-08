@@ -1,8 +1,8 @@
 {
-  "version": "1.0.30",
+  "version": "1.0.31",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-08T15:13:10.406Z",
-  "sizeBytes": 2018764,
-  "notes": "v1.0.30: Đưa nút Tạo hộ từ PDF (AI) ra thanh công cụ chính và vào ngay trong cửa sổ Thêm hộ dân — AI vừa tự động điền thông tin hộ mới (Mã hộ, Họ tên, CCCD, Địa chỉ...) vừa áp giá toàn bộ hạng mục từ file PDF scan",
+  "releasedAt": "2026-12-08T15:20:30.249Z",
+  "sizeBytes": 2018800,
+  "notes": "v1.0.31: Cập nhật mô hình mặc định sang Gemini 3.8 Flash và bổ sung cơ chế tự động chuyển đổi model khả dụng nếu Google ngừng hỗ trợ model cũ",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
