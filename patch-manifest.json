@@ -1,8 +1,8 @@
 {
-  "version": "1.0.9",
+  "version": "1.0.10",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-08T05:41:57.531Z",
-  "sizeBytes": 1482680,
-  "notes": "v1.0.9: Thiết kế lại Bảng tính chi tiết (BTCT/BTCTKK) khi in và xuất Excel chuẩn đẹp như chương trình Access cũ (phân nhóm xám, 9 cột, thông tin hộ)",
+  "releasedAt": "2026-12-08T05:48:45.317Z",
+  "sizeBytes": 1482870,
+  "notes": "v1.0.10: Chuẩn hóa tỷ lệ 9 cột (table-layout: fixed, A4 ngang) và bảng màu xanh dương đậm #000080 giống hệt chương trình Access cũ cho cả In/PDF và Xuất Excel",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
