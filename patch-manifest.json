@@ -1,8 +1,8 @@
 {
-  "version": "1.0.17",
+  "version": "1.0.18",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-08T11:46:58.314Z",
-  "sizeBytes": 1486729,
-  "notes": "v1.0.17: Tăng độ tương phản đường kẻ mảnh (1px) phân cách giữa các dòng đơn giá và giữa các cột Mã số, Hạng mục, ĐVT, Đơn giá, Ghi chú",
+  "releasedAt": "2026-12-08T12:00:04.147Z",
+  "sizeBytes": 1487075,
+  "notes": "v1.0.18: Thêm nút đóng/mở cửa sổ Danh sách hộ (lưu trạng thái); tối ưu độ rộng các cột STT, Mã số, SL, Đơn giá, Ghi chú, Thao tác để ưu tiên cột Hạng mục rộng nhất",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
