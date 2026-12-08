@@ -1,8 +1,8 @@
 {
-  "version": "1.0.12",
+  "version": "1.0.13",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-08T06:05:44.094Z",
-  "sizeBytes": 1484530,
-  "notes": "v1.0.12: Bổ sung đầy đủ 9 nút in & thiết lập trang in nhanh ngay trên màn hình Áp giá (In bảng tính chi tiết chung, In tất cả bảng tính, DS hộ ảnh hưởng, Thiết lập trang in, TH đất theo hộ/thửa, THKP, NVTC, Tiền còn lại)",
+  "releasedAt": "2026-12-08T06:11:20.158Z",
+  "sizeBytes": 1484742,
+  "notes": "v1.0.13: Nâng cấp chất lượng in PDF siêu nét vượt chương trình cũ (viền mảnh vector 0.5pt, mật độ dòng chuẩn hành chính 9.5pt, nền xám dòng nhóm sắc nét, tự động đánh số Trang X/Y)",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
