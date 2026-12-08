@@ -1,8 +1,8 @@
 {
-  "version": "1.0.24",
+  "version": "1.0.25",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-08T14:20:54.014Z",
-  "sizeBytes": 1487605,
-  "notes": "v1.0.24: Áp dụng font chữ Times New Roman đồng bộ cho toàn bộ chương trình",
+  "releasedAt": "2026-12-08T14:25:02.269Z",
+  "sizeBytes": 1487693,
+  "notes": "v1.0.25: Phục hồi lại font chữ mặc định (Be Vietnam Pro & JetBrains Mono) như phiên bản v1.0.23",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
