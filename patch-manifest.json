@@ -1,8 +1,8 @@
 {
-  "version": "1.0.16",
+  "version": "1.0.17",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-08T11:39:18.867Z",
-  "sizeBytes": 1486701,
-  "notes": "v1.0.16: Đóng cột Ngày hiệu lực trên bảng Đơn giá BT, thêm đường kẻ mảnh phân cách rõ giữa các dòng (kể cả cột Ghi chú), tối ưu độ rộng cột và tăng không gian quan sát",
+  "releasedAt": "2026-12-08T11:46:58.314Z",
+  "sizeBytes": 1486729,
+  "notes": "v1.0.17: Tăng độ tương phản đường kẻ mảnh (1px) phân cách giữa các dòng đơn giá và giữa các cột Mã số, Hạng mục, ĐVT, Đơn giá, Ghi chú",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
