@@ -1,8 +1,8 @@
 {
-  "version": "1.0.15",
+  "version": "1.0.16",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-08T11:23:41.708Z",
-  "sizeBytes": 1486466,
-  "notes": "v1.0.15: Thêm mục Đơn giá BT vào khu vực Tra cứu & Báo cáo (nhập sửa trực tiếp); bổ sung nút đóng/mở thanh menu trái để mở rộng không gian áp giá",
+  "releasedAt": "2026-12-08T11:39:18.867Z",
+  "sizeBytes": 1486701,
+  "notes": "v1.0.16: Đóng cột Ngày hiệu lực trên bảng Đơn giá BT, thêm đường kẻ mảnh phân cách rõ giữa các dòng (kể cả cột Ghi chú), tối ưu độ rộng cột và tăng không gian quan sát",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
