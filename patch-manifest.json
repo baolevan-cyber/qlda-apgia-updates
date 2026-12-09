@@ -1,8 +1,8 @@
 {
-  "version": "1.0.36",
+  "version": "1.0.37",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-09T08:50:34.074Z",
-  "sizeBytes": 2026252,
-  "notes": "v1.0.36: Bổ sung mục Kiểm tra & Kiểm soát sai sót (bắt lỗi tự động: đơn giá=0, lệch DONGIABT, sai công thức, trùng dòng, thiếu hỗ trợ đi kèm, số lượng đột biến, cờ [KIỂM TRA LẠI] + Đối soát khớp số liệu chéo toàn đợt và từng hộ)",
+  "releasedAt": "2026-12-09T09:14:19.890Z",
+  "sizeBytes": 2026522,
+  "notes": "v1.0.37: Gắn thêm nút Xuất PDF (in / lưu PDF đầy đủ tất cả dòng) ngay cạnh nút Xuất Excel (CSV) trong mục Kiểm tra & Kiểm soát sai sót",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
