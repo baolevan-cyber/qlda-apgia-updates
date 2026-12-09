@@ -1,8 +1,8 @@
 {
-  "version": "1.0.35",
+  "version": "1.0.36",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-09T08:35:59.805Z",
-  "sizeBytes": 2019554,
-  "notes": "v1.0.35: Đồng bộ bảng Đơn giá BT trong Danh mục & Dữ liệu dùng chung giao diện tối ưu (ẩn cột Ngày hiệu lực, đường kẻ mảnh rõ nét, dồn không gian cho các cột khác)",
+  "releasedAt": "2026-12-09T08:50:34.074Z",
+  "sizeBytes": 2026252,
+  "notes": "v1.0.36: Bổ sung mục Kiểm tra & Kiểm soát sai sót (bắt lỗi tự động: đơn giá=0, lệch DONGIABT, sai công thức, trùng dòng, thiếu hỗ trợ đi kèm, số lượng đột biến, cờ [KIỂM TRA LẠI] + Đối soát khớp số liệu chéo toàn đợt và từng hộ)",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
