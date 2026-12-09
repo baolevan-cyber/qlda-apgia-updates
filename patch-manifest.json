@@ -1,8 +1,8 @@
 {
-  "version": "1.0.33",
+  "version": "1.0.34",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-09T08:15:08.022Z",
-  "sizeBytes": 2019974,
-  "notes": "v1.0.33: Xóa bỏ nút Nhập PDF (AI) trên thanh công cụ chi tiết hộ dân (giữ nút Tạo hộ từ PDF (AI) ở khu vực Thêm HS mới)",
+  "releasedAt": "2026-12-09T08:25:55.363Z",
+  "sizeBytes": 2020153,
+  "notes": "v1.0.34: Đổi tên chương trình thành UniLand, bổ sung đầy đủ thông tin tác giả (Lê Văn Bảo • ĐT/Zalo: 0947431777 • Email: bao.le.van@gmail.com) vào giao diện phần mềm và bộ cài đặt Windows",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
