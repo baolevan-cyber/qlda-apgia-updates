@@ -1,8 +1,8 @@
 {
-  "version": "1.0.68",
+  "version": "1.0.69",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-11T10:08:39.162Z",
-  "sizeBytes": 2051897,
-  "notes": "Cập nhật phần bổ sung QLDA Áp Giá 1.0.68",
+  "releasedAt": "2026-12-11T10:12:24.963Z",
+  "sizeBytes": 2051892,
+  "notes": "Cập nhật phần bổ sung QLDA Áp Giá 1.0.69",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
