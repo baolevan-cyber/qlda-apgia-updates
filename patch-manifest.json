@@ -1,9 +1,9 @@
 {
-  "version": "1.0.87",
+  "version": "1.0.88",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-13T08:13:49.292Z",
-  "sizeBytes": 2071695,
-  "sha256": "fc37f6aa2d4de9442f3bc96aa2a708e10809a75c5acb108145de56542fbcbb2d",
-  "notes": "• Không cộng dồn số hộ của Phương án bổ sung vào tổng số hộ của Đợt và tổng hồ sơ trên thanh tiêu đề (đếm theo hộ duy nhất trong đợt).\n• Hiển thị rõ số hộ ngay trên danh sách Phương án (ví dụ: PA04 — Phương án bổ sung 4 (23 hộ)).",
+  "releasedAt": "2026-12-13T09:22:29.783Z",
+  "sizeBytes": 2072075,
+  "sha256": "a2c66a4d9c53a791e3fb50ac49d1f45b486aa4df6392b45ec354c38bfa6b558e",
+  "notes": "• Ẩn hộp thoại chọn Phương án tại màn hình Áp giá & Hồ sơ (chỉ giữ ở tab Phương án bổ sung).\n• Thêm nút '+ Thêm đợt mới' ngay cạnh danh sách Đợt để tạo nhanh đợt thực hiện mới.",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
