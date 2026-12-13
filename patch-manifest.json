@@ -1,9 +1,9 @@
 {
-  "version": "1.0.86",
+  "version": "1.0.87",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-13T08:04:18.258Z",
-  "sizeBytes": 2071632,
-  "sha256": "23e80e11e69b5d20b72ede334a73c13902f1c616b0ed2d8ca29972f1f6817364",
-  "notes": "• Nâng cấp giao diện nhập giá trị trong 'Phương án bổ sung' giống hệt màn hình Áp giá & Hồ sơ (dòng nhập nhanh cố định, gợi ý thông minh, nhấp đúp sửa trực tiếp, tự tính mật độ, Form chi tiết, In & Xuất Excel).",
+  "releasedAt": "2026-12-13T08:13:49.292Z",
+  "sizeBytes": 2071695,
+  "sha256": "fc37f6aa2d4de9442f3bc96aa2a708e10809a75c5acb108145de56542fbcbb2d",
+  "notes": "• Không cộng dồn số hộ của Phương án bổ sung vào tổng số hộ của Đợt và tổng hồ sơ trên thanh tiêu đề (đếm theo hộ duy nhất trong đợt).\n• Hiển thị rõ số hộ ngay trên danh sách Phương án (ví dụ: PA04 — Phương án bổ sung 4 (23 hộ)).",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
