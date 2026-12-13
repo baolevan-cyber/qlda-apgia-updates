@@ -1,9 +1,9 @@
 {
-  "version": "1.0.91",
+  "version": "1.0.92",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-13T11:31:29.409Z",
-  "sizeBytes": 2074154,
-  "sha256": "dc4a0e31c16e0013c3e29a7cc9ffafa14478c401eb2f16d2aded6fd692e67a0d",
-  "notes": "• Mở rộng kiểm tra đối chiếu loại đất theo cùng số thửa (chuẩn hóa số thửa như 03 = 3): chặn cả trường hợp đất ở/phi nông nghiệp khác loại với Hỗ trợ đào tạo, chuyển đổi nghề và tìm kiếm việc làm.",
+  "releasedAt": "2026-12-13T11:38:43.251Z",
+  "sizeBytes": 2074506,
+  "sha256": "d1a9be09529343223c0a03585befc8e158416b1ad0fc42805137e7d5c34b8359",
+  "notes": "Cập nhật UniLand 1.0.92",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
