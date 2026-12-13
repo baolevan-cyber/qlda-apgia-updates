@@ -1,9 +1,9 @@
 {
-  "version": "1.0.89",
+  "version": "1.0.90",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-13T10:29:03.171Z",
-  "sizeBytes": 2072610,
-  "sha256": "37af0c769ff721eda0091031d68ff442a4bfb97985921e931116ef2e396d49f2",
-  "notes": "• Sửa các lỗi thiếu import ở backend (xuất báo cáo THLD/TKTH/DSHS, chốt lưu trữ, chuyển DB/import ACCDB).\n• Đồng bộ công thức tính tiền Frontend/Backend khi ô trống, sửa cộng dồn diện tích khả dụng theo từng thửa, tổng ngang THKP (bao gồm mã 6*), tránh ghi đè đơn giá tự nhập về 0 khi tính toán lại.\n• Sửa đồng bộ trạng thái giữa PA00 & PA bổ sung (duyệt, CCCD, bàn giao mặt bằng) và sửa lỗi chọn 'Tất cả Đợt', tiêu đề in Pháp lý, cập nhật ghi chú pháp lý & lọc báo cáo.",
+  "releasedAt": "2026-12-13T11:17:45.226Z",
+  "sizeBytes": 2073893,
+  "sha256": "06bfc8f5fe0164ae09f7a33366fcb20ba6924724f4cf0aeeaaac683106014043",
+  "notes": "• Chặn nhập trùng (cùng mã và cùng số lượng) đối với bồi thường đất (11*/12*) và các khoản hỗ trợ (4*/6*).\n• Chặn áp sai loại đất hỗ trợ 2 lần giá (đất CLN không được áp hỗ trợ cây hàng năm/lúa và ngược lại, theo cùng thửa hoặc cùng diện tích).\n• Bắt buộc ghi số thửa tại cột Ghi chú đối với Hỗ trợ đào tạo, chuyển đổi nghề và tìm kiếm việc làm.",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
