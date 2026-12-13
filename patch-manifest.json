@@ -1,9 +1,9 @@
 {
-  "version": "1.0.93",
+  "version": "1.0.94",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-13T11:49:16.853Z",
-  "sizeBytes": 2075141,
-  "sha256": "6a6806bf24e3cfb892cc8a47881d67097f535b2722681790b3633348e99615b7",
-  "notes": "Cập nhật UniLand 1.0.93",
+  "releasedAt": "2026-12-13T14:47:35.607Z",
+  "sizeBytes": 2080680,
+  "sha256": "ef4b67fcbd0ab6b96b28a19701ae44c8ba8275dfa847ad753abebe57e5c78581",
+  "notes": "Cập nhật UniLand 1.0.94",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
