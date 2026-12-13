@@ -1,9 +1,9 @@
 {
-  "version": "1.0.85",
+  "version": "1.0.86",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-13T07:53:48.543Z",
-  "sizeBytes": 2076768,
-  "sha256": "125cf404ee0e4fc161db4c0f729e2d61b03d4a613b842cfc8118f9cfba1b1c6c",
-  "notes": "• Sửa lỗi 'nowIso is not defined' khi tạo hoặc chỉnh sửa Phương án bổ sung.",
+  "releasedAt": "2026-12-13T08:04:18.258Z",
+  "sizeBytes": 2071632,
+  "sha256": "23e80e11e69b5d20b72ede334a73c13902f1c616b0ed2d8ca29972f1f6817364",
+  "notes": "• Nâng cấp giao diện nhập giá trị trong 'Phương án bổ sung' giống hệt màn hình Áp giá & Hồ sơ (dòng nhập nhanh cố định, gợi ý thông minh, nhấp đúp sửa trực tiếp, tự tính mật độ, Form chi tiết, In & Xuất Excel).",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
