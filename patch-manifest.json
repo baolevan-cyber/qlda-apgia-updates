@@ -1,9 +1,9 @@
 {
-  "version": "1.0.81",
+  "version": "1.0.82",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-13T04:08:29.269Z",
-  "sizeBytes": 2072041,
-  "sha256": "06962af06bafbd419657be7cdebeb87d6596187b7ca202c37b2caae9888d5c37",
-  "notes": "• Hiển thị dòng hạng mục vừa nhập lên trên cùng (sắp xếp theo thời gian nhập mới nhất trước).",
+  "releasedAt": "2026-12-13T07:17:08.119Z",
+  "sizeBytes": 2073685,
+  "sha256": "158245ab1635c33660022be6f40896d643f4f7403ffde1a72910af025f6a3f57",
+  "notes": "• Khi chọn phương án bổ sung (khác PA00), nút 'Thêm HS mới' tự chuyển thành 'Thêm hộ BS' để chọn nhanh hộ dân từ danh sách của đợt đang chọn.",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
