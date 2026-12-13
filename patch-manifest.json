@@ -1,9 +1,9 @@
 {
-  "version": "1.0.78",
+  "version": "1.0.79",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-13T03:05:04.484Z",
-  "sizeBytes": 2071814,
-  "sha256": "cebda3f02a74681af60ebc2583e111dd78820cf73de764f693ada4d54bb5ab81",
-  "notes": "• Tự động cập nhật lại số lượng hộ theo Đợt / Phương án ngay sau khi chuyển đợt, thêm hoặc xóa hộ.\n• Thêm nút đóng/mở thanh nút in báo cáo (9 mẫu) để mở rộng không gian làm việc.\n• Tối ưu tốc độ tải giao diện, tăng cường bảo mật cập nhật & đồng bộ thương hiệu UniLand.",
+  "releasedAt": "2026-12-13T03:49:49.073Z",
+  "sizeBytes": 2071949,
+  "sha256": "a3ad64b2b184dfd0f4e2e91c26dd787175e3cb64bd2e3e03bbf3f4c971c96e18",
+  "notes": "• Cố định dòng nhập liệu nhanh ngay dưới tiêu đề bảng (không bị trôi khi cuộn danh sách dài).\n• Bổ sung phím Enter để nhập/chấp nhận nhanh ở ô Mã số (khi không mở gợi ý) và trong các hộp thoại Thêm/Sửa hộ dân, Thêm/Sửa hạng mục.",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
