@@ -1,9 +1,9 @@
 {
-  "version": "1.0.79",
+  "version": "1.0.80",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-13T03:49:49.073Z",
-  "sizeBytes": 2071949,
-  "sha256": "a3ad64b2b184dfd0f4e2e91c26dd787175e3cb64bd2e3e03bbf3f4c971c96e18",
-  "notes": "• Cố định dòng nhập liệu nhanh ngay dưới tiêu đề bảng (không bị trôi khi cuộn danh sách dài).\n• Bổ sung phím Enter để nhập/chấp nhận nhanh ở ô Mã số (khi không mở gợi ý) và trong các hộp thoại Thêm/Sửa hộ dân, Thêm/Sửa hạng mục.",
+  "releasedAt": "2026-12-13T04:01:25.086Z",
+  "sizeBytes": 2072038,
+  "sha256": "63369898c6c08b7fdaa72861e45f8802a0cab296ec71418e851c0404af64bfe5",
+  "notes": "• Cho phép nhập/sửa trùng mã hạng mục (cây trồng, nhà, công trình ở các thửa khác nhau) và chỉ hiện thông báo nhắc nhở nhẹ thay vì chặn lưu.",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
