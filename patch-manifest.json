@@ -1,9 +1,9 @@
 {
-  "version": "1.0.84",
+  "version": "1.0.85",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-13T07:47:43.531Z",
-  "sizeBytes": 2076775,
-  "sha256": "f60f0c786d574bc0d8f7efed94bfc7e1474b2897860b3119e656ac7c8487b8d4",
-  "notes": "• Đơn giản hóa hộp thoại 'Thêm phương án bổ sung': bỏ Số văn bản, Ngày văn bản, Ghi chú.\n• Hiển thị ngay danh sách hộ thuộc Đợt đang chọn để tích chọn đưa thông tin hộ vào phương án bổ sung (không kèm giá trị BT, HT, TĐC cũ).",
+  "releasedAt": "2026-12-13T07:53:48.543Z",
+  "sizeBytes": 2076768,
+  "sha256": "125cf404ee0e4fc161db4c0f729e2d61b03d4a613b842cfc8118f9cfba1b1c6c",
+  "notes": "• Sửa lỗi 'nowIso is not defined' khi tạo hoặc chỉnh sửa Phương án bổ sung.",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
