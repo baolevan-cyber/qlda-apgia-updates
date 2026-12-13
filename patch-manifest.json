@@ -1,9 +1,9 @@
 {
-  "version": "1.0.82",
+  "version": "1.0.83",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-13T07:17:08.119Z",
-  "sizeBytes": 2073685,
-  "sha256": "158245ab1635c33660022be6f40896d643f4f7403ffde1a72910af025f6a3f57",
-  "notes": "• Khi chọn phương án bổ sung (khác PA00), nút 'Thêm HS mới' tự chuyển thành 'Thêm hộ BS' để chọn nhanh hộ dân từ danh sách của đợt đang chọn.",
+  "releasedAt": "2026-12-13T07:31:56.259Z",
+  "sizeBytes": 2076629,
+  "sha256": "d53877203b944fab5306b8e390f456199f2e61f29b17c36107c398c7d1805cbb",
+  "notes": "• Sửa lỗi lặp chữ 'Khu vực VIIIIII...' trong mẫu báo cáo về đúng 'Khu vực VII' (không bị lặp lại khi khởi động lại).\n• Đổi nút 'Đợt bổ sung' thành 'Phương án bổ sung': chọn Đợt, chọn/thêm/sửa/xóa Phương án bổ sung, chọn hộ từ Đợt đang chọn (chỉ lấy thông tin hộ) và tự nhập giá trị bồi thường, hỗ trợ, tái định cư bổ sung.",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
