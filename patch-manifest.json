@@ -1,9 +1,9 @@
 {
-  "version": "1.0.88",
+  "version": "1.0.89",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-13T09:22:29.783Z",
-  "sizeBytes": 2072075,
-  "sha256": "a2c66a4d9c53a791e3fb50ac49d1f45b486aa4df6392b45ec354c38bfa6b558e",
-  "notes": "• Ẩn hộp thoại chọn Phương án tại màn hình Áp giá & Hồ sơ (chỉ giữ ở tab Phương án bổ sung).\n• Thêm nút '+ Thêm đợt mới' ngay cạnh danh sách Đợt để tạo nhanh đợt thực hiện mới.",
+  "releasedAt": "2026-12-13T10:29:03.171Z",
+  "sizeBytes": 2072610,
+  "sha256": "37af0c769ff721eda0091031d68ff442a4bfb97985921e931116ef2e396d49f2",
+  "notes": "• Sửa các lỗi thiếu import ở backend (xuất báo cáo THLD/TKTH/DSHS, chốt lưu trữ, chuyển DB/import ACCDB).\n• Đồng bộ công thức tính tiền Frontend/Backend khi ô trống, sửa cộng dồn diện tích khả dụng theo từng thửa, tổng ngang THKP (bao gồm mã 6*), tránh ghi đè đơn giá tự nhập về 0 khi tính toán lại.\n• Sửa đồng bộ trạng thái giữa PA00 & PA bổ sung (duyệt, CCCD, bàn giao mặt bằng) và sửa lỗi chọn 'Tất cả Đợt', tiêu đề in Pháp lý, cập nhật ghi chú pháp lý & lọc báo cáo.",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
