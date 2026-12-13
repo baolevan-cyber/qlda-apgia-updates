@@ -1,9 +1,9 @@
 {
-  "version": "1.0.90",
+  "version": "1.0.91",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-13T11:17:45.226Z",
-  "sizeBytes": 2073893,
-  "sha256": "06bfc8f5fe0164ae09f7a33366fcb20ba6924724f4cf0aeeaaac683106014043",
-  "notes": "• Chặn nhập trùng (cùng mã và cùng số lượng) đối với bồi thường đất (11*/12*) và các khoản hỗ trợ (4*/6*).\n• Chặn áp sai loại đất hỗ trợ 2 lần giá (đất CLN không được áp hỗ trợ cây hàng năm/lúa và ngược lại, theo cùng thửa hoặc cùng diện tích).\n• Bắt buộc ghi số thửa tại cột Ghi chú đối với Hỗ trợ đào tạo, chuyển đổi nghề và tìm kiếm việc làm.",
+  "releasedAt": "2026-12-13T11:31:29.409Z",
+  "sizeBytes": 2074154,
+  "sha256": "dc4a0e31c16e0013c3e29a7cc9ffafa14478c401eb2f16d2aded6fd692e67a0d",
+  "notes": "• Mở rộng kiểm tra đối chiếu loại đất theo cùng số thửa (chuẩn hóa số thửa như 03 = 3): chặn cả trường hợp đất ở/phi nông nghiệp khác loại với Hỗ trợ đào tạo, chuyển đổi nghề và tìm kiếm việc làm.",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
