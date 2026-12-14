@@ -1,9 +1,9 @@
 {
-  "version": "1.0.103",
+  "version": "1.0.104",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-14T09:01:38.994Z",
-  "sizeBytes": 2095720,
-  "sha256": "dd81e6b84b781f911ef384e2597feeb8822c4812e9c19a515c118505238db54a",
-  "notes": "• Ẩn hoàn toàn bảng gợi ý dòng nhập nhanh khi đang sửa dòng (!editingRowId).\n• Bảng gợi ý thay thế khi sửa dòng chỉ mở khi bắt đầu gõ tìm kiếm ở ô Mã số hoặc Hạng mục.",
+  "releasedAt": "2026-12-14T09:10:28.736Z",
+  "sizeBytes": 2095687,
+  "sha256": "a1aef5e1284522f6d1268d6bd01e0d8a0dd9524787d613ba353ae263411ff9f7",
+  "notes": "• Khi nhấp đúp chọn dòng cần sửa, bảng Gợi ý thông minh (45 mục) tự động mở ngay bên dưới dòng đó với giao diện chuẩn (Mã số | Hạng mục | ĐVT | Đơn giá) để chọn thay thế trực tiếp.\n• Click vào ô Mã số hoặc Hạng mục trên dòng đang sửa cũng mở lại bảng Gợi ý thông minh.",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
