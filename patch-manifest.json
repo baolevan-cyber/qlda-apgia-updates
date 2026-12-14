@@ -1,9 +1,9 @@
 {
-  "version": "1.0.97",
+  "version": "1.0.98",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-14T07:28:00.263Z",
-  "sizeBytes": 2090964,
-  "sha256": "73f47da01b44af2b0cfb89f77892bd327d7a18b993ba972700959347ae4cc0b9",
-  "notes": "Cập nhật UniLand 1.0.97",
+  "releasedAt": "2026-12-14T08:14:28.104Z",
+  "sizeBytes": 2092466,
+  "sha256": "fb790116ddc19c248787cac1a46f30865e97fefa0d1655254ea708da117aa197",
+  "notes": "• Cho phép sửa trực tiếp Mã số, Hạng mục, Đơn giá trên dòng đã chọn (giữ nguyên vị trí, SL, Ghi chú).\n• Gợi ý thông minh đổi thứ tự cột: Mã số | Hạng mục | ĐVT | Đơn giá.\n• Bàn giao mặt bằng: thêm cột Đất NNQL sau Đất NN, trước DT đã giao.\n• Hồ sơ hộ: nhập nhiều thửa (Số thửa • Loại đất GCN • Loại đất đo đạc + Thêm thửa).\n• Đất 11D không ghi chú mặc định hiểu là LUC; ghi chú đất nông nghiệp khác hiểu là HNK.\n• Lọc chi tiết từ khóa \"mộ\" tự gom mộ đất, mộ đá, mộ xây gạch, nấm mộ, tháp + thêm nút In / Xuất PDF.\n• Tự kiểm tra cập nhật khi mở app, định kỳ 5 phút và khi quay lại cửa sổ.",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
