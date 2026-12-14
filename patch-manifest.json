@@ -1,9 +1,9 @@
 {
-  "version": "1.0.100",
+  "version": "1.0.101",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-14T08:35:04.935Z",
-  "sizeBytes": 2093567,
-  "sha256": "b02df2c86fb46421ea0105b5cbfa71b56b26979eee4fc0803ff062745e24b35a",
-  "notes": "• Sửa lỗi bảng gợi ý thông minh phía trên tự nhảy xuống che dòng khi click vào sửa trực tiếp trên dòng.\n• Bảng gợi ý sửa thay thế chỉ mở khi người dùng gõ tìm Mã số hoặc Hạng mục.",
+  "releasedAt": "2026-12-14T08:42:44.869Z",
+  "sizeBytes": 2095695,
+  "sha256": "7c3bd30646480912d5556421ceda2fa5883ea3a17bb4c84dd0065d170a48a127",
+  "notes": "• Lọc dữ liệu chi tiết: Bấm In / Xuất PDF sẽ in toàn bộ danh sách kết quả lọc (không bị cắt bởi khung cuộn) kèm 2 bảng thống kê bên dưới: theo từng loại hạng mục và theo Mã đợt / Mã hộ / Họ tên.",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
