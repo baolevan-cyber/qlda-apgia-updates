@@ -1,9 +1,9 @@
 {
-  "version": "1.0.98",
+  "version": "1.0.99",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-14T08:14:28.104Z",
-  "sizeBytes": 2092466,
-  "sha256": "fb790116ddc19c248787cac1a46f30865e97fefa0d1655254ea708da117aa197",
-  "notes": "• Cho phép sửa trực tiếp Mã số, Hạng mục, Đơn giá trên dòng đã chọn (giữ nguyên vị trí, SL, Ghi chú).\n• Gợi ý thông minh đổi thứ tự cột: Mã số | Hạng mục | ĐVT | Đơn giá.\n• Bàn giao mặt bằng: thêm cột Đất NNQL sau Đất NN, trước DT đã giao.\n• Hồ sơ hộ: nhập nhiều thửa (Số thửa • Loại đất GCN • Loại đất đo đạc + Thêm thửa).\n• Đất 11D không ghi chú mặc định hiểu là LUC; ghi chú đất nông nghiệp khác hiểu là HNK.\n• Lọc chi tiết từ khóa \"mộ\" tự gom mộ đất, mộ đá, mộ xây gạch, nấm mộ, tháp + thêm nút In / Xuất PDF.\n• Tự kiểm tra cập nhật khi mở app, định kỳ 5 phút và khi quay lại cửa sổ.",
+  "releasedAt": "2026-12-14T08:23:50.020Z",
+  "sizeBytes": 2093559,
+  "sha256": "b929ab30494deb1cd82213247afd9fcc58eb7385d72488d696844a48c5cb6336",
+  "notes": "• Sửa trực tiếp thay thế tại dòng áp dụng cho cả bồi thường đất, cây trồng, công trình, hỗ trợ...\n• Đối chiếu tự động Số thửa & Loại đất GCN đã khai báo trên Hồ sơ hộ khi nhập/sửa chi tiết đất.\n• Lọc từ khóa \"mộ / mồ mả / mả\" tự động gom mộ đất, mộ đá, mộ xây gạch, nấm mộ, tháp hài cốt.\n• Cập nhật đầy đủ nội dung mới vào mục HD sử dụng.",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
