@@ -1,9 +1,9 @@
 {
-  "version": "1.0.105",
+  "version": "1.0.106",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-16T03:57:53.157Z",
-  "sizeBytes": 2103457,
-  "sha256": "35724d57a38989b26eed697061ff993ea1fc178e6c106ecc19bc9d98aced5f62",
-  "notes": "v1.0.105: Sửa lỗi font tiếng Việt trình cài đặt, thêm chức năng Phương án dự thảo, cho phép tự chọn nơi lưu trữ dữ liệu & sao lưu, và thêm nút Chỉ áp dụng giá mới cho Mã 11* và 12*.",
+  "releasedAt": "2026-12-16T04:03:09.744Z",
+  "sizeBytes": 2103587,
+  "sha256": "e8b13fc5b084479ba988f38f95f19caf3bdbc7907ed7f326bc947a9e94d42fa6",
+  "notes": "v1.0.106: Tăng cường tự động kiểm tra và thông báo bản cập nhật mới ngay khi mở chương trình (tắt cache manifest, hiển thị badge Cập nhật vX.Y.Z, toast và hộp thoại cập nhật nổi trên màn hình).",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
