@@ -1,9 +1,15 @@
 {
-  "version": "1.0.107",
+  "version": "1.0.108",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-16T04:34:54.944Z",
-  "sizeBytes": 2105951,
-  "sha256": "4d4bf8fad3069ec555e3df43efa3dcf9fd3ed7d772b8ab06f1443a2b6aacb8cc",
-  "notes": "v1.0.107: Thêm thanh in báo cáo (9 mẫu + ẩn/hiện) cho Phương án dự thảo; mở hộp thoại chọn thư mục lưu trữ trên Windows; giữ tối đa 02 bản sao lưu; bỏ tiền tố DA01 khi in/xuất PDF; tự tính mật độ cho mọi loại đất và tối ưu đổi cây tận dụng diện tích vôi dư.",
-  "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
+  "releasedAt": "2026-12-16T07:54:46.577Z",
+  "sizeBytes": 2111848,
+  "sha256": "1803724b5be9e84aaa95e8146c00d4a84063649137d2574d85c2c1ffcd456b1d",
+  "notes": "v1.0.108: Thêm Khóa chốt lại cho Phương án dự thảo; thêm nút Thông tin hộ, In bảng tính, Excel, + Form chi tiết độc lập trong Phương án dự thảo; nâng cấp hộp thoại UniLand – Thông tin chốt PA nhập Người chốt & Ghi chú; hỗ trợ điều khiển tự động báo cập nhật và yêu cầu nhập Key từ xa.",
+  "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip",
+  "autoPromptAll": false,
+  "autoPromptHwids": [],
+  "requireLicense": false,
+  "forceReenterKeyHwids": [],
+  "forceReenterKeyAt": "",
+  "blockedHwids": []
 }
