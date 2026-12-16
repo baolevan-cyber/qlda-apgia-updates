@@ -1,9 +1,9 @@
 {
-  "version": "1.0.104",
+  "version": "1.0.105",
   "minBaseVersion": "1.0.6",
-  "releasedAt": "2026-12-14T09:10:28.736Z",
-  "sizeBytes": 2095687,
-  "sha256": "a1aef5e1284522f6d1268d6bd01e0d8a0dd9524787d613ba353ae263411ff9f7",
-  "notes": "• Khi nhấp đúp chọn dòng cần sửa, bảng Gợi ý thông minh (45 mục) tự động mở ngay bên dưới dòng đó với giao diện chuẩn (Mã số | Hạng mục | ĐVT | Đơn giá) để chọn thay thế trực tiếp.\n• Click vào ô Mã số hoặc Hạng mục trên dòng đang sửa cũng mở lại bảng Gợi ý thông minh.",
+  "releasedAt": "2026-12-16T03:57:53.157Z",
+  "sizeBytes": 2103457,
+  "sha256": "35724d57a38989b26eed697061ff993ea1fc178e6c106ecc19bc9d98aced5f62",
+  "notes": "v1.0.105: Sửa lỗi font tiếng Việt trình cài đặt, thêm chức năng Phương án dự thảo, cho phép tự chọn nơi lưu trữ dữ liệu & sao lưu, và thêm nút Chỉ áp dụng giá mới cho Mã 11* và 12*.",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip"
 }
