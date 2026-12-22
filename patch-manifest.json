@@ -6,7 +6,7 @@
   "sha256": "d1664cf3fad761e0e664c787025abd3a3019a8a21e63b48aac9effa98dc23c48",
   "notes": "Cập nhật v1.0.147: Thêm dòng 'TRUNG TÂM PHÁT TRIỂN QUỸ ĐẤT TPCT' phía trên 'CHI NHÁNH PHÁT TRIỂN QUỸ ĐẤT KHU VỰC VII' ở màn hình đăng nhập.",
   "patchUrl": "https://raw.githubusercontent.com/baolevan-cyber/qlda-apgia-updates/main/qlda-patch.zip",
-  "autoPromptAll": false,
+  "autoPromptAll": true,
   "autoPromptHwids": [],
   "requireLicense": false,
   "forceReenterKeyHwids": [],
